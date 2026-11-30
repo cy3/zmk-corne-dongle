@@ -59,7 +59,7 @@
             bindings = <
 &kp TAB    &kp Q  &kp W  &kp E     &kp R  &kp T                        &mmv MOVE_UP                &kp Y        &kp U  &kp I      &kp O    &kp P     &kp BSPC
 &kp LCTRL  &kp A  &kp S  &kp D     &kp F  &kp G        &mmv MOVE_LEFT  &mkp LCLK  &mmv MOVE_RIGHT  &kp H        &kp J  &kp K      &kp L    &kp SEMI  &kp ENTER
-&kp LSHFT  &kp Z  &kp X  &kp C     &kp V  &kp B        &mkp RCLK       &mmv MOVE_DOWN              &kp N        &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp RSHFT
+&kp LSHFT  &kp Z  &kp X  &kp C     &kp V  &kp B         &mkp MCLK       &mmv MOVE_DOWN              &kp N        &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp RSHFT
                          &kp LALT  &mo 1  &kp SPACE                                                &kp SPACE    &mo 2  &kp LGUI
             >;
              sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
@@ -68,10 +68,10 @@
         lower_layer {
             display-name = "sym";
             bindings = <
-&kp TILDE &kp EXCL  &kp AT    &kp HASH    &kp DLLR     &kp PRCNT                        &mmv MOVE_UP                     &kp CARET    &kp AMPS    &kp ASTRK  &kp LPAR   &kp RPAR   &kp BSPC
-&trans    &kp ESC   &kp ESC   &kp ESC     &kp LG(LA(PSCRN))      &kp LG(LS(S))    &mmv MOVE_LEFT  &mkp LCLK       &mmv MOVE_RIGHT  &kp MINUS    &kp PLUS    &kp EQUAL  &kp LBKT   &kp RBKT   &kp DQT
-&trans    &none     &none     &none       &none        &none            &mkp MCLK       &mmv MOVE_DOWN                   &kp UNDER    &kp BSLH    &kp PIPE   &kp LBRC   &kp RBRC   &trans
-                              &trans      &trans       &trans                                                            &kp SPACE    &trans      &trans
+&kp TILDE &kp EXCL  &kp AT    &kp HASH    &kp DLLR     &kp PRCNT                               &msc SCRL_UP                     &kp CARET    &kp AMPS    &kp ASTRK  &kp LPAR   &kp RPAR   &kp BSPC
+&trans    &kp ESC   &kp ESC   &kp ESC     &kp LG(LA(PSCRN))      &kp LG(LS(S))    &msc SCRL_LEFT &mkp RCLK &msc SCRL_RIGHT      &kp MINUS    &kp PLUS    &kp EQUAL  &kp LBKT   &kp RBKT   &kp DQT
+&trans    &none     &none     &none       &none        &none                       &mkp MCLK     &msc SCRL_DOWN                  &kp UNDER    &kp BSLH    &kp PIPE   &kp LBRC   &kp RBRC   &trans
+                              &trans      &trans       &trans                                                                   &kp SPACE    &trans      &trans
             >;             
             sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>;
             /*LG(LS(S))  := Win(= LGUI) + Shift(= LSHIFT) + S */
